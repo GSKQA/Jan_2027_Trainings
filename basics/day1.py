@@ -58,6 +58,12 @@ print("Automation")
 print(10/3)
 
 
+l = ["Naga","Auto"]
+
+res = enumerate(l)
+print(next(res))
+print(next(res))
+
 
 
 
